@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="S.R. Deekshitha - AI/ML portfolio focused on RAG, NLP, FastAPI, FAISS, BM25, Streamlit, and Ollama." />
+  <title>S.R. Deekshitha | AI/ML Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="network"></canvas>
+  <div class="cursor-glow"></div>
+  <div class="progress-bar"></div>
+
+  <header class="navbar">
+    <a href="#home" class="brand">&lt;D/&gt; S.R. Deekshitha</a>
+    <button class="menu-btn" aria-label="Open menu">☰</button>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">AI/ML Student · RAG Developer · Backend Learner</p>
+        <h1>Building AI systems that <span class="gradient-text">retrieve, reason, and answer</span> from real documents.</h1>
+        <p class="typing-line"><span id="typing"></span><span class="caret">|</span></p>
+        <p class="hero-text">
+          I am a B.Tech Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning.
+          My current focus is Retrieval-Augmented Generation, semantic search, document intelligence, and clean backend systems.
+        </p>
+        <div class="hero-actions">
+          <a href="https://github.com/deekshitha15103-del/AIOS" target="_blank" class="btn primary">View AIOS</a>
+          <a href="resume.pdf" target="_blank" class="btn secondary">Download Resume</a>
+          <a href="mailto:deekshitha15103@gmail.com" class="btn icon">✉</a>
+        </div>
+        <div class="quick-links">
+          <a href="https://github.com/deekshitha15103-del" target="_blank">GitHub</a>
+          <a href="https://www.linkedin.com/in/deekshitha-s-r-31bb24289" target="_blank">LinkedIn</a>
+          <a href="mailto:deekshitha15103@gmail.com">Email</a>
+          <span>Chittoor, India</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-card">
+          <img src="assets/deekshitha.png" alt="S.R. Deekshitha" />
+          <div class="floating-card top"><span class="dot"></span>Open to AI/ML Internships</div>
+          <div class="floating-card bottom">Current focus: RAG + NLP</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <div class="section-title"><span>01</span><h2>About Me</h2></div>
+      <div class="about-grid">
+        <div>
+          <p>I enjoy building real AI systems instead of only learning concepts. My strongest work so far is AIOS, a local hybrid RAG application that combines PDF ingestion, semantic retrieval, keyword retrieval, source citations, and local LLM inference.</p>
+          <p>I am interested in work where machine learning, backend engineering, and product thinking meet. I want to grow as an AI/ML engineer by building useful systems that are reliable, explainable, and easy to use.</p>
+        </div>
+        <div class="about-card">
+          <h3>Currently focused on</h3>
+          <ul>
+            <li>Retrieval-Augmented Generation</li>
+            <li>Semantic Search and Embeddings</li>
+            <li>FastAPI backend systems</li>
+            <li>Document Intelligence</li>
+            <li>Local LLM applications</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <div class="section-title"><span>02</span><h2>Skills</h2></div>
+      <div class="skill-grid">
+        <div class="skill-card"><span class="skill-icon">🧠</span><h3>AI / ML</h3><p>RAG, NLP, semantic search, embeddings, prompt engineering, document intelligence.</p></div>
+        <div class="skill-card"><span class="skill-icon">⚙️</span><h3>Backend</h3><p>Python, FastAPI, REST APIs, Pydantic, modular backend architecture, Swagger docs.</p></div>
+        <div class="skill-card"><span class="skill-icon">🔎</span><h3>Retrieval</h3><p>FAISS vector search, BM25 keyword search, hybrid retrieval, source-grounded answers.</p></div>
+        <div class="skill-card"><span class="skill-icon">🛠️</span><h3>Tools</h3><p>Git, GitHub, Docker, Streamlit, Ollama, VS Code, Postman, PyPDF, Sentence Transformers.</p></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <div class="section-title"><span>03</span><h2>Projects</h2></div>
+      <article class="project featured">
+        <div class="project-content">
+          <p class="eyebrow">Flagship Project</p>
+          <h3>AIOS — Local Hybrid RAG Application</h3>
+          <p>AIOS is an enterprise-inspired Retrieval-Augmented Generation assistant that allows users to upload PDFs and ask natural language questions. It combines semantic search using FAISS with BM25 keyword retrieval, then sends the best context to Llama 3.2 through Ollama for grounded answer generation.</p>
+          <ul>
+            <li>Built FastAPI APIs for document upload, search, and question answering.</li>
+            <li>Implemented PDF extraction, chunking, embeddings, FAISS indexing, and BM25 retrieval.</li>
+            <li>Added source-grounded responses with retrieved chunk previews and relevance scores.</li>
+            <li>Built a Streamlit interface for upload, chat, and source inspection.</li>
+            <li>Prepared GitHub documentation with screenshots, API references, and setup instructions.</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>FastAPI</span><span>Streamlit</span><span>FAISS</span><span>BM25</span><span>Ollama</span><span>RAG</span></div>
+          <div class="project-actions">
+            <a class="btn primary" href="https://github.com/deekshitha15103-del/AIOS" target="_blank">View Repository</a>
+            <a class="btn secondary" href="#contact">Discuss Project</a>
+          </div>
+        </div>
+        <div class="project-visual">
+          <div class="app-window">
+            <div class="window-bar"><span></span><span></span><span></span><p>AIOS / Enterprise RAG Assistant</p></div>
+            <div class="app-layout">
+              <aside><div class="mini-logo">AIOS</div><div class="side-line active"></div><div class="side-line"></div><div class="side-line"></div><div class="side-line"></div></aside>
+              <section>
+                <div class="screen-title">Ask questions from your documents</div>
+                <div class="question">What skills are mentioned?</div>
+                <div class="answer">Python, FastAPI, Streamlit, FAISS, BM25, Sentence Transformers, Ollama, and RAG.</div>
+                <div class="source-box"><strong>Source 1</strong><span>Confidence 88%</span></div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project compact reveal">
+        <div class="project-content">
+          <p class="eyebrow">RAG Backend Project</p>
+          <h3>Enterprise RAG Assistant</h3>
+          <p>A backend-focused Retrieval-Augmented Generation assistant built to understand the core mechanics of document ingestion, vector search, source tracking, and FastAPI-based question answering.</p>
+          <ul>
+            <li>Implemented document upload and indexing flow.</li>
+            <li>Built chunk generation and embedding pipeline.</li>
+            <li>Used FAISS for semantic retrieval.</li>
+            <li>Added source tracking to improve answer transparency.</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>FastAPI</span><span>FAISS</span><span>Embeddings</span><span>RAG</span></div>
+          <div class="project-actions"><a class="btn secondary" href="https://github.com/deekshitha15103-del" target="_blank">View GitHub</a></div>
+        </div>
+      </article>
+    </section>
+
+    <section id="journey" class="section reveal">
+      <div class="section-title"><span>04</span><h2>Learning Journey</h2></div>
+      <div class="timeline">
+        <div class="timeline-item"><span>Phase 1</span><h3>Backend Foundations</h3><p>Worked with Python, FastAPI, API routes, schemas, and modular backend design.</p></div>
+        <div class="timeline-item"><span>Phase 2</span><h3>RAG Pipeline</h3><p>Built PDF ingestion, chunking, embeddings, vector indexing, and retrieval.</p></div>
+        <div class="timeline-item"><span>Phase 3</span><h3>Hybrid Retrieval</h3><p>Improved retrieval quality using FAISS semantic search and BM25 keyword matching.</p></div>
+        <div class="timeline-item"><span>Phase 4</span><h3>Product Polish</h3><p>Added Streamlit UI, README, screenshots, Docker setup, GitHub polish, and portfolio.</p></div>
+      </div>
+    </section>
+
+    <section class="stats reveal">
+      <div><strong>2</strong><span>RAG Projects</span></div>
+      <div><strong>10+</strong><span>Technologies Used</span></div>
+      <div><strong>100%</strong><span>Local AIOS Inference</span></div>
+      <div><strong>RAG</strong><span>Current Focus</span></div>
+    </section>
+
+    <section id="contact" class="section contact reveal">
+      <div class="section-title"><span>05</span><h2>Contact</h2></div>
+      <p>I am open to AI/ML internship opportunities, especially in RAG, NLP, document intelligence, backend APIs, and applied LLM systems.</p>
+      <div class="contact-actions">
+        <a href="mailto:deekshitha15103@gmail.com">deekshitha15103@gmail.com</a>
+        <a href="https://github.com/deekshitha15103-del" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/deekshitha-s-r-31bb24289" target="_blank">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© 2026 S.R. Deekshitha · AI/ML Portfolio</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
